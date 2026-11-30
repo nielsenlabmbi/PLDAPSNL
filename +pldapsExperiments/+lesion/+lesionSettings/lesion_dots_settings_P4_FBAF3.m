@@ -4,8 +4,8 @@ function s = lesion_dots_settings_P4_FBAF3
 
 %%%these parameters can get changed
 s.behavior.reward.amount = [0.15 0.35 0.35 0.35];
-s.stimulus.width=20; %start value (deg)
-s.stimulus.delta_width = 5; %step size using keys (deg)
+s.stimulus.width=15; %start value (deg)
+s.stimulus.delta_width = 1; %step size using keys (deg)
 s.display.viewdist = 57; %cm
 s.stimulus.duration.ITI = 0.2;
 

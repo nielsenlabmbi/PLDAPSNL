@@ -13,8 +13,8 @@ s.stimulus.rotation=[-1,1]; %flipped relative to normal grating because matrix i
 s.stimulus.displacement=45;
 
 s.stimulus.sf = 0.25;
-s.stimulus.dotSize=1; %diameter
-s.stimulus.dotSpacing=1.5; %spacing between centers 
+s.stimulus.dotSize=.4; %diameter
+s.stimulus.dotSpacing=.5; %spacing between centers 
 
 
 s.stimulus.range = 121;

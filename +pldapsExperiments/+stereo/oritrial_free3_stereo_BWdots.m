@@ -219,7 +219,7 @@ PixPerDeg = 1/DegPerPix;
 
 %set up stimulus
 p.trial.stimulus.phase = mod(180, (rand < 0.5)*180 + 180); % phase is random 0 or 180
-p.trial.stimulus.angle = p.trial.stimulus.refangle + p.trial.stimulus.rotation(condIdx)*p.trial.stimulus.displacement;
+p.trial.stimulus.angle = p.trial.stimulus.refangle - p.trial.stimulus.rotation(condIdx)*p.trial.stimulus.displacement;
 
 
 % meshgrid the size of the screen

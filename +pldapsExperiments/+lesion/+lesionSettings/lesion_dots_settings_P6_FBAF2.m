@@ -11,7 +11,7 @@ s.stimulus.duration.ITI = 0.2;
 s.stimulus.dotSize=0.7; %deg
 s.stimulus.dotDensity = 0.75; %dots/deg^2
 s.stimulus.dotColor = 0;
-s.stimulus.dotCoherence =  .75; 
+s.stimulus.dotCoherence =  1; 
 s.stimulus.dotSpeed = 72; %deg/sec
 s.stimulus.dotLifetime = 25; %ms, 
 s.stimulus.direction = [0 180];
@@ -21,7 +21,7 @@ s.stimulus.width=10; %deg
 s.stimulus.stimSide= [-1 1];
 s.stimulus.midpointIR = 1; %turn stimulus on when crossing midline
 s.stimulus.centerY=540+360; %vertical stimulus position (pixels)
-s.stimulus.offset=0; %horizontal offset in deg (from point where stimulus turns on)
+s.stimulus.offset=15; %horizontal offset in deg (from point where stimulus turns on)
 s.stimulus.durStim = 20; %start stimulus duration (sec)
 
 s.datapixx.adc.channels = [2 4 6 8 10];
